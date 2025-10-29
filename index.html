@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Janmasthan Yoga Club</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Sana Janmasthan</h1>
+                <p>Yoga Club</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#admission">Admission</a></li>
+                <li><a href="#members">Members</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="admin-btn" id="adminBtn">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <section id="home" class="hero">
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="https://i.ibb.co/svtw567d/IMG20250816071607.jpg" alt="Yoga Session 1">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/GQY6mDkf/IMG20250816072131.jpg" alt="Yoga Session 2">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/jvYBDqhR/jk.jpg" alt="Yoga Session 3">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/My0bR5WZ/qc.jpg" alt="Yoga Session 4">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/C3gbTPHh/up4.jpg" alt="Yoga Session 5">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/BKv9ZgmQ/up7.jpg" alt="Yoga Session 6">
+            </div>
+            <div class="slide fade">
+                <img src="https://i.ibb.co/DP3N7tDW/vr.jpg" alt="Yoga Session 7">
+            </div>
+        </div>
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h2 class="hero-title">Welcome to Serenity</h2>
+                <p class="hero-subtitle">Transform Your Mind, Body & Soul</p>
+                <a href="#admission" class="cta-btn">Begin Your Journey</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Our Sanctuary</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <p>At Sana Janmasthan Yoga Club, we believe in the transformative power of yoga. Our sanctuary offers a peaceful haven where ancient wisdom meets modern wellness. Experience the profound benefits of traditional yoga practices in a luxurious, supportive environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Journey in Pictures</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Moments of peace, strength, and transformation</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="practice">
+                    <img src="https://i.ibb.co/svtw567d/IMG20250816071607.jpg" alt="Morning Yoga Session">
+                    <div class="gallery-overlay">
+                        <h3>Morning Flow</h3>
+                        <p>Starting the day with intention</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="practice">
+                    <img src="https://i.ibb.co/GQY6mDkf/IMG20250816072131.jpg" alt="Group Meditation">
+                    <div class="gallery-overlay">
+                        <h3>Group Meditation</h3>
+                        <p>Finding peace together</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="community">
+                    <img src="https://i.ibb.co/jvYBDqhR/jk.jpg" alt="Community Session">
+                    <div class="gallery-overlay">
+                        <h3>Community Connection</h3>
+                        <p>Growing together in harmony</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="practice">
+                    <img src="https://i.ibb.co/My0bR5WZ/qc.jpg" alt="Advanced Practice">
+                    <div class="gallery-overlay">
+                        <h3>Advanced Asanas</h3>
+                        <p>Mastering the art of balance</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="community">
+                    <img src="https://i.ibb.co/C3gbTPHh/up4.jpg" alt="Workshop">
+                    <div class="gallery-overlay">
+                        <h3>Wellness Workshop</h3>
+                        <p>Learning and growing</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="practice">
+                    <img src="https://i.ibb.co/BKv9ZgmQ/up7.jpg" alt="Sunset Yoga">
+                    <div class="gallery-overlay">
+                        <h3>Evening Practice</h3>
+                        <p>Embracing tranquility</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="community">
+                    <img src="https://i.ibb.co/DP3N7tDW/vr.jpg" alt="Outdoor Session">
+                    <div class="gallery-overlay">
+                        <h3>Nature Connection</h3>
+                        <p>One with the earth</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Gallery Filter -->
+            <div class="gallery-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="practice">Practice</button>
+                <button class="filter-btn" data-filter="community">Community</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section id="admission" class="admission">
+        <div class="container">
+            <div class="section-header">
+                <h2>Admission Information</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="admission-form-container">
+                <form id="admissionForm" class="admission-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">Yoga Experience</label>
+                        <select id="experience" name="experience" required>
+                            <option value="">Select...</option>
+                            <option value="beginner">Beginner</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Why do you want to join?</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Members Section -->
+    <section id="members" class="members">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Community</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <!-- Leadership Section -->
+            <div class="leadership-section">
+                <div class="leader-card founder-card">
+                    <div class="leader-icon">👤</div>
+                    <h3>Sagungbam Rajen</h3>
+                    <span class="leader-badge founder">Founder</span>
+                    <p class="leader-desc">Visionary leader bringing yoga to our community</p>
+                </div>
+                <div class="leader-card teacher-card">
+                    <div class="leader-icon">🧘</div>
+                    <h3>Oja Ramananda</h3>
+                    <span class="leader-badge teacher">Teacher</span>
+                    <p class="leader-desc">Experienced yoga instructor guiding our practice</p>
+                </div>
+            </div>
+
+            <!-- Regular Members -->
+            <div class="members-header">
+                <h3>Our Members</h3>
+            </div>
+            <div id="membersList" class="members-grid">
+                <!-- Members will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2>Working Days & Schedule</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Our classes adapt to the seasons for optimal practice</p>
+            </div>
+            
+            <!-- Winter Schedule -->
+            <div class="season-schedule">
+                <div class="season-header">
+                    <h3>❄️ Winter Schedule</h3>
+                    <p>November to February</p>
+                </div>
+                <div class="schedule-grid">
+                    <div class="schedule-card">
+                        <h3>Monday - Friday</h3>
+                        <div class="time-slot">
+                            <span class="time">5:30 AM - 7:00 AM</span>
+                            <span class="class-type">Morning Practice</span>
+                        </div>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Saturday</h3>
+                        <div class="time-slot">
+                            <span class="time">5:30 AM - 7:00 AM</span>
+                            <span class="class-type">Weekend Session</span>
+                        </div>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Sunday</h3>
+                        <div class="time-slot">
+                            <span class="time">Rest Day</span>
+                            <span class="class-type">Meditation & Reflection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summer Schedule -->
+            <div class="season-schedule">
+                <div class="season-header summer">
+                    <h3>☀️ Summer Schedule</h3>
+                    <p>March to October</p>
+                </div>
+                <div class="schedule-grid">
+                    <div class="schedule-card">
+                        <h3>Monday - Friday</h3>
+                        <div class="time-slot">
+                            <span class="time">5:00 AM - 6:50 AM</span>
+                            <span class="class-type">Morning Practice</span>
+                        </div>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Saturday</h3>
+                        <div class="time-slot">
+                            <span class="time">5:00 AM - 6:50 AM</span>
+                            <span class="class-type">Weekend Session</span>
+                        </div>
+                    </div>
+                    <div class="schedule-card">
+                        <h3>Sunday</h3>
+                        <div class="time-slot">
+                            <span class="time">Rest Day</span>
+                            <span class="class-type">Meditation & Reflection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Connect With Us</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>Keishamthong Moirang Ningthou Leirak<br>(Sana Janmasthan Club)<br>Imphal West, Manipur 795001</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <p>info@sanajoga.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <p>Not provided yet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Login Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Admin Login</h2>
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="adminUsername">Username</label>
+                    <input type="text" id="adminUsername" required>
+                </div>
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <input type="password" id="adminPassword" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div class="lightbox-caption"></div>
+        <button class="lightbox-prev">❮</button>
+        <button class="lightbox-next">❯</button>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="adminPanel" class="admin-panel">
+        <div class="admin-content">
+            <div class="admin-header">
+                <h2>Admin Dashboard</h2>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+            <div class="admin-sections">
+                <div class="admin-section">
+                    <h3>Pending Applications</h3>
+                    <div id="applicationslist" class="applications-list"></div>
+                </div>
+                <div class="admin-section">
+                    <h3>Manage Members</h3>
+                    <div id="adminMembersList" class="admin-members-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Sana Janmasthan Yoga Club. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
